@@ -97,7 +97,15 @@ s = [f"<html><head><meta charset=utf-8>{CSS}</head><body>",
            + [["<b>Total</b>", *[f"<b>{count[x]}</b>" for x in "pfbn"], f"<b>{total}</b>"]], num=(1, 2, 3, 4, 5)),
      f"<p>Pass {count['p']} + Fail {count['f']} + Blocked {count['b']} + Not run {count['n']} = "
      f"{sum(count.values())}, which matches the {total} cases in the plan. "
-     f"Execution completeness (Pass + Fail) / planned = {done}/{total} = {done / total * 100:.1f}%.</p>"]
+     f"Execution completeness (Pass + Fail) / planned = {done}/{total} = {done / total * 100:.1f}%.</p>",
+     "<h2>Why some cases are blocked</h2>",
+     "<p>Most of the blocked cases need something we could not see in our local copy. Seven of them check the "
+     "email that gets sent or the line written in the server log, and our test copy has no inbox to catch the "
+     "emails, so we checked everything else in those cases and wrote it down. Two needed the approvals list to be "
+     "empty but other testers had pending users in the same database at the same time. In one login case the "
+     "direct sign in call gave back no error text we could read. The cron case needs the "
+     "secret key from the server settings and the plain text AI case needs the AI to answer in a broken way on "
+     "purpose, which we cannot force.</p>"]
 for status, title in [("f", "Failed cases"), ("b", "Blocked cases"), ("n", "Cases not run")]:
     body = issue_rows(status)
     s.append(f"<h2>{title} ({len(body)})</h2>")
