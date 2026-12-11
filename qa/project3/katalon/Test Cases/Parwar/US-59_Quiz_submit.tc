@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-59 | Parwar | positive | Expected: Submit Quiz works only after all 5 answers | Project 2: PASS</description>
+   <name>US-59_Quiz_submit</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a830085a-43f4-5382-9c37-3627761e3564</testCaseGuid>
+</TestCaseEntity>

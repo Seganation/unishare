@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-1 | Rawa | positive | Expected: Lisa is added with role Viewer and status Pending | Project 2: FAIL</description>
+   <name>US-1_Invite_student_as_viewer</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3133e150-80e6-510c-aaba-6e46eee2f3a3</testCaseGuid>
+</TestCaseEntity>

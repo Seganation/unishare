@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-16 | Rawa | positive | Expected: message Article saved as draft and article listed as DRAFT | Project 2: FAIL</description>
+   <name>US-16_Create_article_draft</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a59f2f13-91a9-59fd-9390-4bc91fbe5fc0</testCaseGuid>
+</TestCaseEntity>

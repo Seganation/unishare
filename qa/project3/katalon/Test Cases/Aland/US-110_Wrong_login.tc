@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-110 | Aland | negative | Expected: same error Invalid email or password both times and stays on /login | Project 2: PASS</description>
+   <name>US-110_Wrong_login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3e2250c5-acee-5cde-97aa-664bbfd050db</testCaseGuid>
+</TestCaseEntity>

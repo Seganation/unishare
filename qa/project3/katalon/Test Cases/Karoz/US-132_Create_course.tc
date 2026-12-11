@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-132 | Karoz | positive | Expected: message Course created successfully! and purple course in the list | Project 2: FAIL</description>
+   <name>US-132_Create_course</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>acbae632-3053-5e54-a13c-e11ba2f28494</testCaseGuid>
+</TestCaseEntity>

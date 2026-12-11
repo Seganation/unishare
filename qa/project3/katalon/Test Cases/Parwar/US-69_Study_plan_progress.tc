@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-69 | Parwar | positive | Expected: progress changes and message Task updated shows | Project 2: FAIL</description>
+   <name>US-69_Study_plan_progress</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0f0c8156-8ad7-599c-af22-d237f45df86f</testCaseGuid>
+</TestCaseEntity>

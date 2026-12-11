@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-145 | Karoz | negative | Expected: Access Denied, Only the course owner can access settings | Project 2: PASS</description>
+   <name>US-145_Non_owner_settings</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e4a0dd8e-8d3b-5d07-a6b2-f15bdfc89bc1</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Opens the login page and signs in. Used by the other test cases.</description>
+   <name>Login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>88e52494-ef69-54d4-aa86-db85347aa587</testCaseGuid>
+   <variable>
+      <defaultValue>'sarah@student.utm.my'</defaultValue>
+      <description></description>
+      <id>5346fd89-0d7f-5558-8442-aceaa311d281</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+</TestCaseEntity>

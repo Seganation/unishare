@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-107 | Aland | positive | Expected: Welcome Back, then /courses, session is Sarah APPROVED | Project 2: PASS</description>
+   <name>US-107_Student_login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5b8ccc17-b968-55bc-8f67-fe6aafc08af2</testCaseGuid>
+</TestCaseEntity>

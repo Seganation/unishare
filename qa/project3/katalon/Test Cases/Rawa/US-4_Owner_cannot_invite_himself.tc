@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-4 | Rawa | negative | Expected: error You can't invite yourself and nobody added | Project 2: FAIL</description>
+   <name>US-4_Owner_cannot_invite_himself</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>54a21146-11ac-53a6-8495-9deaa7a46268</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-144 | Karoz | positive | Expected: message Course updated successfully! and new title and green colour | Project 2: FAIL</description>
+   <name>US-144_Edit_course</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>acce57d6-1181-57d8-9745-a748967b77f0</testCaseGuid>
+</TestCaseEntity>

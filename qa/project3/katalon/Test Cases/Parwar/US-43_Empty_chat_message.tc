@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-43 | Parwar | negative | Expected: a message with only spaces is not sent | Project 2: FAIL</description>
+   <name>US-43_Empty_chat_message</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2c449eb3-2412-5dd2-a0a2-0ce8e793b2b5</testCaseGuid>
+</TestCaseEntity>

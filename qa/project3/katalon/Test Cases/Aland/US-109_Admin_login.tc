@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>US-109 | Aland | positive | Expected: admin ends on /admin/approvals | Project 2: PASS</description>
+   <name>US-109_Admin_login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f17d679b-d589-52a4-82f9-e3a01e6d9ea1</testCaseGuid>
+</TestCaseEntity>
